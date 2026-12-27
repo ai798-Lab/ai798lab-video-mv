@@ -36,16 +36,13 @@ Pick a style, then ask for the whole song.
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[Song and lyrics] --> B[Find the beat]
-  B --> C[Time every word]
-  C --> D[You check by ear]
-  D --> E[30 seconds in<br>each style]
-  E --> F[You pick one]
-  F --> G[Storyboard the<br>whole song]
-  G --> H[Render and check]
-```
+1. **Find the beat**: work out when each beat lands.
+2. **Time the lyrics**: match every word to when it is sung.
+3. **You listen**: play the song and correct the timing. This part is yours.
+4. **Make clips**: 30 seconds in each of the four styles.
+5. **You pick one**: say what should change.
+6. **Plan the whole song**: you and the assistant agree on the storyboard.
+7. **Render**: make the full video, then run the automatic checks.
 
 Each frame is calculated from the time in the song. Render it twice and you get the same picture, and changing line three never touches line ten.
 
