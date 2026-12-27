@@ -1,0 +1,12 @@
+{
+ "audio": "song/audio.mp3",
+ "dur": 55.0,
+ "bpm": 120.0,
+ "beatP": 0.5,
+ "beat0": 1.995,
+ "beatsPerBar": 4,
+ "steady": true,
+ "beats": [],
+ "deviation_ms": 7,
+ "bar_confidence": 0.01
+}

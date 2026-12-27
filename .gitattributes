@@ -1,0 +1,6 @@
+*.mp4 binary
+*.mp3 binary
+*.woff2 binary
+*.webp binary
+*.jpg binary
+* text=auto

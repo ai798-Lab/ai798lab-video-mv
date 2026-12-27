@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+# 下面两个是识别歌词时间用的，二选一；都不装也行，用 review.py 人工打拍子标时间
+# mlx-whisper        # 苹果芯片的 Mac
+# faster-whisper     # 其他电脑
+# pypinyin           # 中文歌：识别出同音不同字时也能对上（建议装）

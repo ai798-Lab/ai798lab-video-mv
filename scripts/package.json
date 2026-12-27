@@ -1,0 +1,7 @@
+{
+  "name": "ai798lab-video-mv-scripts",
+  "private": true,
+  "type": "module",
+  "description": "逐帧出片用的依赖。只装 puppeteer-core，用你电脑上已有的 Chrome，不另外下载浏览器",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}
