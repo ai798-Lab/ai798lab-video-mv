@@ -20,6 +20,8 @@
 | [![纯图形](docs/geometry.webp)](examples/zuoguozhan/geometry.mp4) | [![朋克复印拼贴](docs/zine.webp)](examples/zuoguozhan/zine.mp4) |
 | 粗黑体加几何块，字自己当主角。电子、流行、说唱。 | 黑白复印件、荧光色、剪报字。摇滚、朋克、乐队现场。 |
 
+想看整首长歌做出来什么样，可以[在官网看四支完整 MV](https://ai798lab.com/skills/video-mv-261228)。
+
 ## 三步出第一条样片
 
 1. 按[安装说明](INSTALL.md)装好。懒得看就把这个仓库的地址发给助手，让它替你装。
